@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.DocumentClassifier" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/blue_dark</item>
+        <item name="android:navigationBarColor">@color/blue_dark</item>
+        <item name="android:colorAccent">@color/blue_main</item>
+    </style>
+</resources>

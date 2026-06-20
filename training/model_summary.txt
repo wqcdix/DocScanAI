@@ -1,0 +1,22 @@
+MODEL SUMMARY
+
+Dataset classes:
+- birth_certificate: 10 images
+- foreign_passport: 10 images
+- inn: 10 images
+- passport: 10 images
+- snils: 10 images
+
+Training representation:
+- 64×64 normalized image
+- HOG edge descriptors: 1764 features
+- HSV histograms: 34 features
+- color statistics and aspect ratio: 9 features
+- low-resolution grayscale features: 256 features
+- total: 2063 features
+
+Classifier:
+- linear SVM scores converted to a LiteRT/TensorFlow Lite model
+- image augmentations: rotation, translation, scale, brightness and contrast
+
+The Android app performs additional local text/number recognition when readable text is present.

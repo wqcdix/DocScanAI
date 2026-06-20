@@ -1,0 +1,8 @@
+Before building:
+1. Keep the project in a path with English letters only, e.g. C:\AndroidProjects\DocScanAI_v7_clean
+2. In Android Studio choose Gradle JDK = Embedded JDK / JDK 17.
+3. Build -> Generate App Bundles or APKs -> Build APK(s).
+4. APK: app\build\outputs\apk\debug\app-debug.apk
+
+Expected source package in Android view:
+com.example.docscanai
